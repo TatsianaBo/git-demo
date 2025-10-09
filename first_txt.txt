@@ -1,6 +1,2 @@
 First line of text
 Second line for GUI
-2
-3
-4
-5
