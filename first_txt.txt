@@ -1,4 +1,3 @@
 First line of text
 Second line for GUI
 add
-add2
